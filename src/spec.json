@@ -1,0 +1,267 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale per consultare le disponibilità e gestire le prenotazioni delle sale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale nella settimana corrente.",
+      "metrics": [
+        {
+          "label": "Prenotazioni",
+          "value": "12"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Confermate",
+          "value": "10"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "06/05/2024",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "06/05/2024",
+          "11:00",
+          "Sala Nubi",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "07/05/2024",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Girasole",
+          "In attesa"
+        ],
+        [
+          "07/05/2024",
+          "14:00",
+          "Sala Corallo",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "08/05/2024",
+          "09:30",
+          "Sala Nubi",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "08/05/2024",
+          "13:00",
+          "Sala Corallo",
+          "Ufficio Girasole",
+          "In attesa"
+        ],
+        [
+          "09/05/2024",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "09/05/2024",
+          "15:00",
+          "Sala Nubi",
+          "Ufficio Vela",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "elenco-sale",
+      "title": "Elenco sale",
+      "description": "Capacità e dotazioni degli spazi prenotabili.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "78"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "20",
+          "Schermo, tavolo modulare",
+          "Attiva"
+        ],
+        [
+          "Sala Nubi",
+          "16",
+          "Videoproiettore, lavagna",
+          "Attiva"
+        ],
+        [
+          "Sala Corallo",
+          "24",
+          "Schermo, conferenza",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "18",
+          "Lavagna, tavolo modulare",
+          "Attiva"
+        ],
+        [
+          "Sala Lumo",
+          "20",
+          "Schermo, tavolo modulare",
+          "Attiva"
+        ],
+        [
+          "Sala Nubi",
+          "16",
+          "Videoproiettore, lavagna",
+          "Attiva"
+        ],
+        [
+          "Sala Corallo",
+          "24",
+          "Schermo, conferenza",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "18",
+          "Lavagna, tavolo modulare",
+          "Attiva"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti in attesa di conferma o già definite.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "2"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "07/05/2024",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Girasole",
+          "In attesa"
+        ],
+        [
+          "08/05/2024",
+          "13:00",
+          "Sala Corallo",
+          "Ufficio Girasole",
+          "In attesa"
+        ],
+        [
+          "06/05/2024",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "06/05/2024",
+          "11:00",
+          "Sala Nubi",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "07/05/2024",
+          "14:00",
+          "Sala Corallo",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "08/05/2024",
+          "09:30",
+          "Sala Nubi",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "09/05/2024",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Prisma",
+          "Confermata"
+        ],
+        [
+          "09/05/2024",
+          "15:00",
+          "Sala Nubi",
+          "Ufficio Vela",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
